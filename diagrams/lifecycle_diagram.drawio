@@ -1,0 +1,99 @@
+                    +----------------------------------+
+                    |      EMPLOYEE DATA LIFECYCLE     |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |          Raw Data Source         |
+                    |          employees.csv           |
+                    |      Owner: HR Department        |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |          Data Loading            |
+                    |        Tool: Python (Pandas)     |
+                    |      Owner: Data Analyst         |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |         Data Validation          |
+                    | - Check missing values           |
+                    | - Check duplicate records        |
+                    | - Verify data types              |
+                    |      Owner: Data Analyst         |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |          Data Cleaning           |
+                    | - Remove duplicates              |
+                    | - Handle missing values          |
+                    | - Correct invalid data           |
+                    |      Owner: Data Analyst         |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |       Data Transformation        |
+                    | - Average Salary                 |
+                    | - Department Count               |
+                    | - Gender Distribution            |
+                    | - Average Experience             |
+                    |      Owner: Data Analyst         |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |          Data Analysis           |
+                    | - Charts                         |
+                    | - Tables                         |
+                    | - Business Insights              |
+                    |      Owner: Data Analyst         |
+                    +----------------------------------+
+                                  |
+                                  v
+                    +----------------------------------+
+                    |          Final Report            |
+                    | Dashboard / Summary / Insights   |
+                    |    Owner: Business Manager       |
+                    +----------------------------------+
+
+---------------------------------------------------------------
+
+SOURCE OF TRUTH
+
+employees.csv
+      |
+      v
+Validated Data
+      |
+      v
+Cleaned Data
+      |
+      v
+Transformed Data
+      |
+      v
+Final Report
+
+---------------------------------------------------------------
+
+RETENTION POLICY
+
+Raw Data        : 1 Year
+Processed Data  : 6 Months
+Reports         : Permanent
+
+---------------------------------------------------------------
+
+KEY METRICS
+
+• Total Employees
+• Average Salary
+• Department Count
+• Gender Distribution
+• Average Experience
+
+Source of Truth: employees.csv

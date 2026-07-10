@@ -1,0 +1,11 @@
+EmployeeID,Name,Department,Gender,Age,Salary,Experience
+101,Alice,HR,Female,28,45000,3
+102,Bob,IT,Male,32,65000,7
+103,Charlie,Finance,Male,29,55000,5
+104,Diana,Marketing,Female,26,48000,2
+105,Ethan,IT,Male,35,72000,10
+106,Fiona,HR,Female,31,50000,6
+107,George,Finance,Male,30,60000,8
+108,Hannah,Marketing,Female,27,47000,3
+109,Ian,IT,Male,33,68000,9
+110,Julia,HR,Female,29,52000,4
